@@ -8,6 +8,11 @@
       "destaque": true,
       "historico": [
         {
+          "notas": "Bracos sem quebrar (malha tronco/braco), casal nao funde, segunda vista preenche roupa/calcado, calcado por pe, titulo look aproximado com fidelidade peca a peca.",
+          "version_code": 16,
+          "version_name": "1.6-spike"
+        },
+        {
           "notas": "Roupas desta foto: versao de teste.",
           "version_code": 15,
           "version_name": "1.5-spike"
@@ -83,15 +88,15 @@
       "tamanho": "39 MB",
       "tipo": "android",
       "ultima": {
-        "asset": "avatar-spike-v15-debug.apk",
+        "asset": "avatar-spike-v16-debug.apk",
         "certificado_sha256": "45da65ffa35b74d989b120941243339cd500efeec5040c2440e935d3ea13afd0",
-        "correcoes": "Agrupamento de casal nao funde duas pessoas; painel nao diz mais que as outras foram descartadas.",
-        "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/avatar-spike-v15-debug.apk",
-        "implementacoes": "Roupas desta foto: teste o look aproximado de cada pessoa adulta autorizada no avatar, com abstencao e receita salva sem foto.",
-        "sha256": "7ce24cdefbd22f411051128831c15032157390a8fab7a6b7db2881984112a43f",
+        "correcoes": "Bracos quebrados corrigidos; casal abracado nao vira uma pessoa; roupa/calcado com segunda vista e calcado por pe.",
+        "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/avatar-spike-v16-debug.apk",
+        "implementacoes": "Fidelidade peca a peca declarada: cor da foto aplicada, modelo aproximado; catalogo nunca vendido como look da foto.",
+        "sha256": "3ce3ff0f9e9f6bd0a5f2566cc0837747ec53474a066dba69848dbb7319f19bd8",
         "tag": "distribuicao-v1",
-        "version_code": 15,
-        "version_name": "1.5-spike"
+        "version_code": 16,
+        "version_name": "1.6-spike"
       }
     },
     {
@@ -262,8 +267,8 @@
       }
     }
   ],
-  "expira_em": "2027-01-19T13:47:06Z",
-  "gerado_em": "2026-12-20T13:47:06Z",
+  "expira_em": "2027-01-19T14:00:46Z",
+  "gerado_em": "2026-12-20T14:00:46Z",
   "loja": "DM Store: loja dos aplicativos em desenvolvimento (repositorio publico assinado, conexao pronta)",
   "repositorio": {
     "assinatura": "ECDSA P-256 SHA-256 sobre os bytes de catalogo.json (catalogo.json.sig, base64)",
@@ -276,5 +281,5 @@
     "sem_codigo_fonte": true,
     "tag": "distribuicao-v1"
   },
-  "sequencia": 3
+  "sequencia": 4
 }

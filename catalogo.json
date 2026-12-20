@@ -102,6 +102,11 @@
       "destaque": true,
       "historico": [
         {
+          "notas": "Aviso de atualizacao mais confiavel: a DM Store pede permissao para avisar e, se o aviso nao puder ser mostrado, tenta de novo na proxima verificacao.",
+          "version_code": 17,
+          "version_name": "0.17-beta"
+        },
+        {
           "notas": "Verificacao periodica avisa tambem atualizacao da propria DM Store.",
           "version_code": 16,
           "version_name": "0.16-beta"
@@ -199,13 +204,13 @@
       "ultima": {
         "asset": "dm-store.apk",
         "certificado_sha256": "45da65ffa35b74d989b120941243339cd500efeec5040c2440e935d3ea13afd0",
-        "correcoes": "Aviso de atualizacao inclui a propria DM Store na verificacao periodica.",
+        "correcoes": "Aviso de atualizacao nao se perde mais quando a permissao de notificacao ainda nao foi concedida.",
         "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/dm-store.apk",
-        "implementacoes": "Verificacao periodica avisa tambem atualizacao da propria DM Store; a atualizacao e conferida com hash, pacote, versao e certificado antes de instalar.",
-        "sha256": "297cc2634fa3a39c03c163edf66d8ec8f983126fe165a69ce98f77fd76520e5a",
+        "implementacoes": "Aviso de atualizacao mais confiavel: a DM Store pede permissao para avisar e, se o aviso nao puder ser mostrado, tenta de novo na proxima verificacao.",
+        "sha256": "72b30431f885ff6fd0b9b07dd484fe7d915fc3902d7f7517580ae7205d80898c",
         "tag": "distribuicao-v1",
-        "version_code": 16,
-        "version_name": "0.16-beta"
+        "version_code": 17,
+        "version_name": "0.17-beta"
       }
     },
     {
@@ -257,8 +262,8 @@
       }
     }
   ],
-  "expira_em": "2027-01-19T13:43:09Z",
-  "gerado_em": "2026-12-20T13:43:09Z",
+  "expira_em": "2027-01-19T13:47:06Z",
+  "gerado_em": "2026-12-20T13:47:06Z",
   "loja": "DM Store: loja dos aplicativos em desenvolvimento (repositorio publico assinado, conexao pronta)",
   "repositorio": {
     "assinatura": "ECDSA P-256 SHA-256 sobre os bytes de catalogo.json (catalogo.json.sig, base64)",
@@ -271,5 +276,5 @@
     "sem_codigo_fonte": true,
     "tag": "distribuicao-v1"
   },
-  "sequencia": 2
+  "sequencia": 3
 }

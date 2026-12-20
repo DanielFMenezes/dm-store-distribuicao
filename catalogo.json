@@ -1,0 +1,270 @@
+{
+  "apps": [
+    {
+      "categoria": "Avatar e moda",
+      "compatibilidade": "Android 8 ou mais novo",
+      "cor": "#7A1F2B",
+      "descricao": "Avatar completo a partir de foto de corpo inteiro, leitura corporal no aparelho, slide de looks e cores por peca. Direcao de arte principal Quadrinhos BR, com 15 estilos votaveis. Privado e local-first: foto apagada apos a leitura por padrao, sem conta e sem internet no app.",
+      "destaque": true,
+      "historico": [
+        {
+          "notas": "Roupas desta foto: versao de teste.",
+          "version_code": 15,
+          "version_name": "1.5-spike"
+        },
+        {
+          "notas": "Mapeamento de pessoas em mais de uma vista.",
+          "version_code": 14,
+          "version_name": "1.4-spike"
+        },
+        {
+          "notas": "Roupas de duas pessoas separadas por pessoa.",
+          "version_code": 13,
+          "version_name": "1.3-spike"
+        },
+        {
+          "notas": "Agrupamento de pessoas e escolha de roupas refinados.",
+          "version_code": 12,
+          "version_name": "1.2-spike"
+        },
+        {
+          "notas": "Direcao de arte principal e estilos para votar.",
+          "version_code": 11,
+          "version_name": "1.1-spike"
+        },
+        {
+          "notas": "Caixa de feedback pela DM Store.",
+          "version_code": 10,
+          "version_name": "1.0-spike"
+        },
+        {
+          "notas": "Selo BETA e correcoes de texto e leitura.",
+          "version_code": 9,
+          "version_name": "0.9-spike"
+        },
+        {
+          "notas": "Medidas proporcionais a foto, com aproximacao declarada.",
+          "version_code": 8,
+          "version_name": "0.8-spike"
+        },
+        {
+          "notas": "Seletor de uma foto, silhueta contida, cores por peca.",
+          "version_code": 7,
+          "version_name": "0.7-spike"
+        },
+        {
+          "notas": "Faixa de tons de pele e cabelo.",
+          "version_code": 6,
+          "version_name": "0.6-spike"
+        },
+        {
+          "notas": "Escolher pessoa, comparar e painel de caracteristicas.",
+          "version_code": 5,
+          "version_name": "0.5-spike"
+        },
+        {
+          "notas": "Primeira leitura de foto de corpo inteiro.",
+          "version_code": 4,
+          "version_name": "0.4-spike"
+        }
+      ],
+      "icone": "A",
+      "id": "avatar",
+      "manifesto": "catalogo.json",
+      "nome": "Avatar e Guarda-Roupa",
+      "pacote": "br.com.dmtech.avatarspike",
+      "prints": [
+        "Quadrinhos BR (principal)",
+        "Slide de looks",
+        "15 estilos para votar",
+        "Painel de analise"
+      ],
+      "repo": "DanielFMenezes/dm-store-distribuicao",
+      "tamanho": "39 MB",
+      "tipo": "android",
+      "ultima": {
+        "asset": "avatar-spike-v15-debug.apk",
+        "certificado_sha256": "45da65ffa35b74d989b120941243339cd500efeec5040c2440e935d3ea13afd0",
+        "correcoes": "Agrupamento de casal nao funde duas pessoas; painel nao diz mais que as outras foram descartadas.",
+        "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/avatar-spike-v15-debug.apk",
+        "implementacoes": "Roupas desta foto: teste o look aproximado de cada pessoa adulta autorizada no avatar, com abstencao e receita salva sem foto.",
+        "sha256": "7ce24cdefbd22f411051128831c15032157390a8fab7a6b7db2881984112a43f",
+        "tag": "distribuicao-v1",
+        "version_code": 15,
+        "version_name": "1.5-spike"
+      }
+    },
+    {
+      "categoria": "Ferramentas",
+      "compatibilidade": "Android 8 ou mais novo",
+      "cor": "#26201A",
+      "descricao": "DM Store: loja dos aplicativos em desenvolvimento, no visual Quadrinhos BR: vitrine, busca, categorias, detalhe com prints e historico, atualizacoes, instalados, caixa de feedback e atualizacao com hash conferido antes do instalador. Conexao pronta pelo repositorio publico assinado; ela mesma se atualiza por aqui.",
+      "destaque": true,
+      "historico": [
+        {
+          "notas": "Baixar e usar: repositorio publico assinado, sem configuracao; a DM Store se atualiza pelo botao Atualizar, entra em Atualizacoes e na notificacao periodica; catalogo com sequencia e expiracao; instalacao recusada sem hash ou certificado.",
+          "version_code": 15,
+          "version_name": "0.15-beta"
+        },
+        {
+          "notas": "Nome DM Store e catalogo atualizado.",
+          "version_code": 14,
+          "version_name": "0.14-beta"
+        },
+        {
+          "notas": "Avisos de erro de conexao mais claros.",
+          "version_code": 13,
+          "version_name": "0.13-beta"
+        },
+        {
+          "notas": "Catalogo embutido atualizado e selo de versao.",
+          "version_code": 12,
+          "version_name": "0.12-beta"
+        },
+        {
+          "notas": "Instalacao de pacote conferido com hash, pacote, versao e certificado.",
+          "version_code": 11,
+          "version_name": "0.11-beta"
+        },
+        {
+          "notas": "Conexao guardada com protecao do aparelho.",
+          "version_code": 10,
+          "version_name": "0.10-beta"
+        },
+        {
+          "notas": "Catalogo assinado e aplicativos em repositorio de distribuicao, sem codigo-fonte.",
+          "version_code": 9,
+          "version_name": "0.9-beta"
+        },
+        {
+          "notas": "Atualizacao sem toque quando o Android permitir; certificado conferido.",
+          "version_code": 8,
+          "version_name": "0.8-beta"
+        },
+        {
+          "notas": "Aviso honesto quando o download nao esta disponivel.",
+          "version_code": 7,
+          "version_name": "0.7-beta"
+        },
+        {
+          "notas": "Vitrine sem repeticao entre Destaques e Outros.",
+          "version_code": 6,
+          "version_name": "0.6-beta"
+        },
+        {
+          "notas": "Correcao de abertura e da verificacao periodica.",
+          "version_code": 5,
+          "version_name": "0.5-beta"
+        },
+        {
+          "notas": "Visual Quadrinhos BR em toda a loja.",
+          "version_code": 4,
+          "version_name": "0.4-beta"
+        },
+        {
+          "notas": "Caixa de feedback dos aplicativos.",
+          "version_code": 3,
+          "version_name": "0.3-beta"
+        },
+        {
+          "notas": "Vitrine, busca, categorias, detalhe, atualizacoes e instalados.",
+          "version_code": 2,
+          "version_name": "0.2-beta"
+        },
+        {
+          "notas": "Primeira versao: catalogo e historico de versoes.",
+          "version_code": 1,
+          "version_name": "0.1-beta"
+        }
+      ],
+      "icone": "D",
+      "id": "gerenciador",
+      "manifesto": "catalogo.json",
+      "nome": "DM Store",
+      "pacote": "br.com.dmtech.gerenciador",
+      "prints": [
+        "Vitrine Quadrinhos BR",
+        "Pagina do aplicativo",
+        "Atualizacoes",
+        "Feedback recebido"
+      ],
+      "repo": "DanielFMenezes/dm-store-distribuicao",
+      "tamanho": "menos de 1 MB",
+      "tipo": "android",
+      "ultima": {
+        "asset": "dm-store.apk",
+        "certificado_sha256": "45da65ffa35b74d989b120941243339cd500efeec5040c2440e935d3ea13afd0",
+        "correcoes": "Conexao pronta: nao precisa configurar nada para baixar e usar.",
+        "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/dm-store.apk",
+        "implementacoes": "Catalogo assinado e aplicativos no repositorio publico de distribuicao. A propria DM Store se atualiza pelo botao Atualizar e entra em Atualizacoes e na notificacao periodica, com hash, pacote, versao e certificado conferidos antes de instalar.",
+        "sha256": "eb1e030895720ba49674862765f67e3d78a05b223a9683478b76c952dbf5d586",
+        "tag": "distribuicao-v1",
+        "version_code": 15,
+        "version_name": "0.15-beta"
+      }
+    },
+    {
+      "categoria": "Carro e audio",
+      "compatibilidade": "Android 8 ou mais novo",
+      "cor": "#2E7D32",
+      "descricao": "Trava a rota de comunicacao no viva-voz durante ligacao, sem loop bruto, com disjuntor de correcoes e log local.",
+      "destaque": false,
+      "historico": [
+        {
+          "notas": "Versao de teste instalada e conferida.",
+          "version_code": 4,
+          "version_name": "1.2"
+        },
+        {
+          "notas": "Correcao de rota sem repeticao insistente.",
+          "version_code": 2,
+          "version_name": "1.1"
+        },
+        {
+          "notas": "Primeira versao de teste.",
+          "version_code": 1,
+          "version_name": "1.0"
+        }
+      ],
+      "icone": "R",
+      "id": "ajudante-rota",
+      "manifesto": "catalogo.json",
+      "nome": "Ajudante de Rota",
+      "pacote": "br.dmtech.ajudanterota",
+      "prints": [
+        "Estado da rota",
+        "Log local",
+        "Start e stop"
+      ],
+      "repo": "DanielFMenezes/dm-store-distribuicao",
+      "tamanho": "21 KB",
+      "tipo": "android",
+      "ultima": {
+        "asset": "ajudante-rota-1.2.apk",
+        "certificado_sha256": "45da65ffa35b74d989b120941243339cd500efeec5040c2440e935d3ea13afd0",
+        "correcoes": "Disjuntor de correcoes e desligamento automatico apos 3 horas.",
+        "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/ajudante-rota-1.2.apk",
+        "implementacoes": "Start/stop por comando externo e log local.",
+        "sha256": "7bd65d48ca7f73a21bcbf990a5b8f2b01abcdb0c8bf7f784153cf2bd7eb0c884",
+        "tag": "distribuicao-v1",
+        "version_code": 4,
+        "version_name": "1.2"
+      }
+    }
+  ],
+  "expira_em": "2027-01-19T13:36:49Z",
+  "gerado_em": "2026-12-20T13:36:49Z",
+  "loja": "DM Store: loja dos aplicativos em desenvolvimento (repositorio publico assinado, conexao pronta)",
+  "repositorio": {
+    "assinatura": "ECDSA P-256 SHA-256 sobre os bytes de catalogo.json (catalogo.json.sig, base64)",
+    "assinatura_url": "https://raw.githubusercontent.com/DanielFMenezes/dm-store-distribuicao/main/catalogo.json.sig",
+    "catalogo_url": "https://raw.githubusercontent.com/DanielFMenezes/dm-store-distribuicao/main/catalogo.json",
+    "download_base": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1",
+    "publico": true,
+    "repo": "DanielFMenezes/dm-store-distribuicao",
+    "rollback": "republicar codigo bom com versionCode novo e changelog dizendo volta de seguranca",
+    "sem_codigo_fonte": true,
+    "tag": "distribuicao-v1"
+  },
+  "sequencia": 1
+}

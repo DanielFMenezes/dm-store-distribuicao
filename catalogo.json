@@ -227,9 +227,14 @@
       "categoria": "Carro e audio",
       "compatibilidade": "Android 8 ou mais novo",
       "cor": "#2E7D32",
-      "descricao": "Trava a rota de comunicacao no viva-voz durante ligacao, sem loop bruto, com disjuntor de correcoes e log local.",
+      "descricao": "Trava a rota de comunicacao no alto-falante principal durante ligacao no carro, inclusive WhatsApp, sem loop bruto, com disjuntor de correcoes e log local.",
       "destaque": false,
       "historico": [
+        {
+          "notas": "Ligacao WhatsApp no carro sai no alto-falante principal, nao no auricular; reconferencia unica em 2s.",
+          "version_code": 5,
+          "version_name": "1.3"
+        },
         {
           "notas": "Versao de teste instalada e conferida.",
           "version_code": 4,
@@ -260,20 +265,20 @@
       "tamanho": "21 KB",
       "tipo": "android",
       "ultima": {
-        "asset": "ajudante-rota-1.2.apk",
+        "asset": "ajudante-rota-1.3.apk",
         "certificado_sha256": "45da65ffa35b74d989b120941243339cd500efeec5040c2440e935d3ea13afd0",
-        "correcoes": "Disjuntor de correcoes e desligamento automatico apos 3 horas.",
-        "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/ajudante-rota-1.2.apk",
-        "implementacoes": "Start/stop por comando externo e log local.",
-        "sha256": "7bd65d48ca7f73a21bcbf990a5b8f2b01abcdb0c8bf7f784153cf2bd7eb0c884",
+        "correcoes": "Gatilho de ligacao WhatsApp (so chamada em andamento) e reconferencia unica da rota em 2s; fora do carro nao mexe na rota.",
+        "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/ajudante-rota-1.3.apk",
+        "implementacoes": "Listener de ligacao Muse e WhatsApp com trava de seguranca por Bluetooth de comunicacao, debounce de 15s e log local sem dados do contato.",
+        "sha256": "0623b6a999062a5f73c7b72228b6ed23326174b7f8a185198d2e394b3e89813f",
         "tag": "distribuicao-v1",
-        "version_code": 4,
-        "version_name": "1.2"
+        "version_code": 5,
+        "version_name": "1.3"
       }
     }
   ],
-  "expira_em": "2027-01-19T17:08:52Z",
-  "gerado_em": "2026-12-20T17:08:52Z",
+  "expira_em": "2027-01-19T20:36:24Z",
+  "gerado_em": "2026-12-20T20:36:24Z",
   "loja": "DM Store: loja dos aplicativos em desenvolvimento (repositorio publico assinado, conexao pronta)",
   "repositorio": {
     "assinatura": "ECDSA P-256 SHA-256 sobre os bytes de catalogo.json (catalogo.json.sig, base64)",
@@ -286,5 +291,5 @@
     "sem_codigo_fonte": true,
     "tag": "distribuicao-v1"
   },
-  "sequencia": 5
+  "sequencia": 6
 }

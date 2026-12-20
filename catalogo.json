@@ -107,6 +107,11 @@
       "destaque": true,
       "historico": [
         {
+          "notas": "Progresso da instalacao no proprio cartao, com botao animado, aviso de aguardando toque e botao Abrir ao concluir.",
+          "version_code": 18,
+          "version_name": "0.18-beta"
+        },
+        {
           "notas": "Aviso de atualizacao mais confiavel: a DM Store pede permissao para avisar e, se o aviso nao puder ser mostrado, tenta de novo na proxima verificacao.",
           "version_code": 17,
           "version_name": "0.17-beta"
@@ -209,13 +214,13 @@
       "ultima": {
         "asset": "dm-store.apk",
         "certificado_sha256": "45da65ffa35b74d989b120941243339cd500efeec5040c2440e935d3ea13afd0",
-        "correcoes": "Aviso de atualizacao nao se perde mais quando a permissao de notificacao ainda nao foi concedida.",
+        "correcoes": "Instalacao nao fica mais presa em Instalando sem aviso: se o Android aguardar confirmacao, o cartao avisa e oferece continuar ou tentar de novo.",
         "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/dm-store.apk",
-        "implementacoes": "Aviso de atualizacao mais confiavel: a DM Store pede permissao para avisar e, se o aviso nao puder ser mostrado, tenta de novo na proxima verificacao.",
-        "sha256": "72b30431f885ff6fd0b9b07dd484fe7d915fc3902d7f7517580ae7205d80898c",
+        "implementacoes": "Ao tocar Instalar ou Atualizar, o botao anima e o cartao mostra o progresso: baixando com porcentagem, conferindo, instalando, aguardando seu toque, instalado ou erro com o motivo. Ao concluir, o cartao confirma e o botao vira Abrir.",
+        "sha256": "93783f0d91f9e4c608f84f57c4bc2327d4ae54c8090e547cfc06856217a6db8d",
         "tag": "distribuicao-v1",
-        "version_code": 17,
-        "version_name": "0.17-beta"
+        "version_code": 18,
+        "version_name": "0.18-beta"
       }
     },
     {
@@ -267,8 +272,8 @@
       }
     }
   ],
-  "expira_em": "2027-01-19T14:00:46Z",
-  "gerado_em": "2026-12-20T14:00:46Z",
+  "expira_em": "2027-01-19T17:08:52Z",
+  "gerado_em": "2026-12-20T17:08:52Z",
   "loja": "DM Store: loja dos aplicativos em desenvolvimento (repositorio publico assinado, conexao pronta)",
   "repositorio": {
     "assinatura": "ECDSA P-256 SHA-256 sobre os bytes de catalogo.json (catalogo.json.sig, base64)",
@@ -281,5 +286,5 @@
     "sem_codigo_fonte": true,
     "tag": "distribuicao-v1"
   },
-  "sequencia": 4
+  "sequencia": 5
 }

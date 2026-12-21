@@ -107,6 +107,11 @@
       "destaque": true,
       "historico": [
         {
+          "notas": "Feedback direto sem WhatsApp: pareamento por convite, previa e consentimento por envio; UX auditada.",
+          "version_code": 20,
+          "version_name": "0.20-beta"
+        },
+        {
           "notas": "Navegacao limpa: principal so com aplicativos, barra inferior com badges e funcoes extras no Mais.",
           "version_code": 19,
           "version_name": "0.19-beta"
@@ -219,13 +224,13 @@
       "ultima": {
         "asset": "dm-store.apk",
         "certificado_sha256": "45da65ffa35b74d989b120941243339cd500efeec5040c2440e935d3ea13afd0",
-        "correcoes": "Tela principal limpa: destinos na barra inferior e funcoes extras no Mais, sem remover nenhuma funcao.",
+        "correcoes": "Botao Voltar visivel, contraste e alvos de toque auditados, linguagem simples.",
         "download_url": "https://github.com/DanielFMenezes/dm-store-distribuicao/releases/download/distribuicao-v1/dm-store.apk",
-        "implementacoes": "Barra inferior Inicio, Atualizar, Instalados, Feedback e Mais, com badges; cabecalho enxuto; conexao, atualizar sem toque, perfil de testador e sobre no Mais; Voltar do Android volta para a lista.",
-        "sha256": "48052d29665aaa25abc6fd396c942dfee956109d9c449af4e0a7673f59b3d32b",
+        "implementacoes": "Envio direto de feedback pela DM Store com convite de pareamento revogavel, previa e consentimento.",
+        "sha256": "5d51d687d5e7ce3954231bf2839c523df9a694570521357487ede493bfaccb15",
         "tag": "distribuicao-v1",
-        "version_code": 19,
-        "version_name": "0.19-beta"
+        "version_code": 20,
+        "version_name": "0.20-beta"
       }
     },
     {
@@ -282,8 +287,8 @@
       }
     }
   ],
-  "expira_em": "2027-01-19T22:36:00Z",
-  "gerado_em": "2026-12-20T22:36:00Z",
+  "expira_em": "2027-01-20T03:02:22Z",
+  "gerado_em": "2026-12-21T03:02:22Z",
   "loja": "DM Store: loja dos aplicativos em desenvolvimento (repositorio publico assinado, conexao pronta)",
   "repositorio": {
     "assinatura": "ECDSA P-256 SHA-256 sobre os bytes de catalogo.json (catalogo.json.sig, base64)",
@@ -296,5 +301,5 @@
     "sem_codigo_fonte": true,
     "tag": "distribuicao-v1"
   },
-  "sequencia": 7
+  "sequencia": 8
 }
